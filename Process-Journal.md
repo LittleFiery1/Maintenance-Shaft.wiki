@@ -15,3 +15,8 @@ Two, if a door moves too far a distance, it turns invisible. This was a problem 
 In terms of design issues, I hadn't planned out how I would prevent players pushing multiple buttons and bringing up multiple layouts at once. My initial plan was to include a slanted plane with each layout that would shove the player off the platform as it came out of the ground. However, then I discovered that doors could trigger other doors. As such, I could implement a brush that would push the player right off, as well as block players that respawn up there from hitting more buttons.
 
 Here's a link to a video that is almost up to date, though the pusher block is a little thinner than it is now: https://youtu.be/y9sKjM521fI
+
+# 4/15/2020
+Well, it's been a while. To tell the truth it slipped my mind to update this given everything. So I'll sum up what's happened.
+
+##Playtesting
