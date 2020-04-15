@@ -34,13 +34,13 @@ I've had 6 playtesters in 2 different groups. The groups had slightly different 
 Three things have been noted:
 
 1. It was very simple for people to camp the spawn area in both versions. In the second version, it wasn't an immediate strategy, but still was what they were doing by the very end.
-![alt-text](https://github.com/LittleFiery1/Quake-The-Spinning-Corridor/blob/master/Playtesting_Image_1.png)
+![alt-text](https://github.com/LittleFiery1/Quake-The-Spinning-Corridor/blob/master/Playtesting_Info_1.png)
 
 2. Almost all playtesters wanted more ammo/weapons. The second version of the map had a few weapons, though there was an exploit where someone could grab all of them at once, while the intention was for someone to be given only one depending on the layout selected.
-![alt-text](https://github.com/LittleFiery1/Quake-The-Spinning-Corridor/blob/master/Playtesting_Image_2.png)
+![alt-text](https://github.com/LittleFiery1/Quake-The-Spinning-Corridor/blob/master/Playtesting_Info_2.png)
 
 3. The spider layout has been heavily criticized. Most playtesters seem to agree that it's the least interesting, as it has the most empty ground space. This also has to do with how large the map itself is, as one playtester told me personally that it was too large.
-![alt-text](https://github.com/LittleFiery1/Quake-The-Spinning-Corridor/blob/master/Playtesting_Image_3.png)
+![alt-text](https://github.com/LittleFiery1/Quake-The-Spinning-Corridor/blob/master/Playtesting_Info_3.png)
 
 ## The Future
 
