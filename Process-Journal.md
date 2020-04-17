@@ -57,3 +57,32 @@ Here are the changes I am planning on making:
 - I would like to change the names of each layout (which are displayed when the players hits the corresponding button). I would like to retheme the map to be a maintenance shaft, with each layout being a mechanical part of a large, mechanical abomination.
 
 - The above I will attempt to theme the textures around.
+
+# 4/17/2020
+In regards to my previous goals:
+
+- Reducing the size of the map/layouts was about as smooth as imaginable. The worst that happened was the third layout, which involved a lot of selecting and moving one unit to the left or right. Look at this:
+![alt-text](https://github.com/LittleFiery1/Quake-The-Spinning-Corridor/blob/master/Maintenance_Shaft_Image_4.png)
+...and imagine selecting every single one of those bars beneath the stairs. Even drag selecting didn't speed it up, as I had to be careful not to select something I didn't want to move. Next time I'll try creating a brush, then use the "select touching" or "select inside" tools to speed this whole thing up.
+
+- I was sadly pressed for time and did not have time to implement this. What I realized is that I had to consider both how to isolate certain weapons when certain layouts were selected _and_ ensure that the player keeps sliding so that they don't hang around and camp the weapon spawner. The only way I imagined this being successful was to implement a system where multiple brushes that are angled would slide around to guide a player down a specific path, with the weapon at the mouth, where the player gets spit out. That would take plenty of planning.
+
+- Resizing the map did make the former spider layout feel less empty. However, when considering the retheming of the map, I had an idea. I turned the spider into a fuel tank, as seen with these two screenshots: 
+![alt-text](https://github.com/LittleFiery1/Quake-The-Spinning-Corridor/blob/master/Maintenance_Shaft_Image_5.png)
+![alt-text](https://github.com/LittleFiery1/Quake-The-Spinning-Corridor/blob/master/Maintenance_Shaft_Image_6.png)
+This would make the top more risky, as the player with more cover also could slip into the tank, putting them at a disadvantage.
+Originally I was going to fill it with slime, when I discovered that liquids weren't entities, but rather just putting a texture on a brush. This turned out not to work; as dumptruck_ds informed me (video here: https://www.youtube.com/watch?v=m8Q28utZsPs), liquids can't move. What I discovered was that when you try, they become solid. So I emptied it. I think this works to a degree as well, as if a player slips into the empty tank, they're a sitting duck for other players.
+
+- The layouts have been renamed "Waterworks," "Power Nodes," "Pistons," "Fuel Tank."
+
+- Strained for time, I was not able to add many architectural details or lights. For a moment I hoped I could place some really bright lights in the corners to cover the whole map; however, the whole map's lighting is rendered at the start, so the layouts underneath the main room were pitch black as a result, meaning to fix that I'd have to place lights as appropriate for those.
+
+However, something I'm mostly proud of is the texturing. Here's other screenshots:
+![alt-text](https://github.com/LittleFiery1/Quake-The-Spinning-Corridor/blob/master/Maintenance_Shaft_Image_1.png)
+![alt-text](https://github.com/LittleFiery1/Quake-The-Spinning-Corridor/blob/master/Maintenance_Shaft_Image_2.png)
+![alt-text](https://github.com/LittleFiery1/Quake-The-Spinning-Corridor/blob/master/Maintenance_Shaft_Image_3.png)
+While taking a 16x16 texture and ballooning it up like the gear texture in the first screenshot sounds like a bad idea in most circumstances, I rather like it. I think it creates an impression that the player is in a massive mechanical monstrosity. While the walls don't look very good up close, the contrast with how compact the textures of the layouts are I think draws attention away from that. I also think the visual theme for each layout is distinct. I'm happy with how the fuel tank turned out as well, seen previously. 
+
+The only one I really wish I'd done better on was the Piston's layout, also seen previously (the image with the beige stairs). For one thing, it blends together too much. For another, I didn't apply details that would increase their resemblance. For instance, I could have detailed the bars underneath the stairs to resemble pistons in a car engine by creating sections with increased girth.
+
+Overall, I'm glad with some of the visual details, but would like to continue working on this if I can find more time at a later date.
